@@ -1,0 +1,39 @@
+name: Report a problem
+description: Something in the app did not work as expected.
+labels: ["problem"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This list is public.** Leave out your client's data, site addresses you are not free to share, and your licence key. Never post controlled or classified information. For a security problem, email brandon@frmsoft.com instead.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Shown at the top of the app, for example 0.4.0.
+    validations:
+      required: true
+  - type: textarea
+    id: did
+    attributes:
+      label: What you did
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: Include the exact wording of any message the app showed.
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Windows version and browser
+      description: For example Windows 11, Microsoft Edge.

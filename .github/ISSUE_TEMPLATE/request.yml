@@ -1,0 +1,19 @@
+name: Ask for a feature
+description: Something you would like the app to do.
+labels: ["request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This list is public.** Leave out your client's data and never post controlled or classified information.
+  - type: textarea
+    id: need
+    attributes:
+      label: What you are trying to do
+      description: The task, not the solution. For example "send the report to a client who needs it as a PDF".
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help
